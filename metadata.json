@@ -1,0 +1,6 @@
+{
+  "name": "Gradio Video Client",
+  "description": "An Android client for Hugging Face Gradio video generation Spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
